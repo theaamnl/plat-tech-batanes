@@ -2,37 +2,37 @@ var places = [
     {
         name: "Basco Lighthouse",
         town: "Naidi Hills, Basco",
-        image: "images/basco-lighthouse.jpg",
+        image: "basco-lighthouse(1).jpg",
         desc: "A stone lighthouse on top of Naidi Hills. From here you can see Basco town, the port and Mt. Iraya. It is a popular place to watch the sunset."
     },
     {
         name: "Vayang Rolling Hills",
         town: "Basco",
-        image: "images/vayang-rolling-hills.jpg",
+        image: "vayang-rolling-hills(1).jpg",
         desc: "Green rolling hills beside the sea where cows and carabaos graze. It is one of the most photographed views in Batanes."
     },
     {
         name: "Marlboro Country",
         town: "Racuh a Payaman, Mahatao",
-        image: "images/marlboro-country.jpg",
+        image: "marlboro-country(1).jpg",
         desc: "A wide pasture land used by the locals for their animals. It overlooks the Pacific Ocean and has a view of Mt. Iraya."
     },
     {
         name: "House of Dakay",
         town: "San Vicente, Ivana",
-        image: "images/house-of-dakay.jpg",
+        image: "house-of-dakay(1).jpg",
         desc: "Built in 1887, it is known as the oldest surviving Ivatan stone house. Its thick walls and cogon roof protect it from strong typhoons."
     },
     {
         name: "Honesty Coffee Shop",
         town: "Ivana",
-        image: "images/honesty-coffee-shop.jpg",
+        image: "honesty-coffee-shop(1).jpg",
         desc: "A small store without a storekeeper. Customers write what they bought in a logbook and leave their payment in a box."
     },
     {
         name: "Chavayan Village",
         town: "Sabtang Island",
-        image: "images/chavayan-village.jpg",
+        image: "chavayan-village(1).jpg",
         desc: "An old village with traditional stone houses and cogon roofs. You can get here by riding a faluwa boat from Ivana port."
     }
 ];
