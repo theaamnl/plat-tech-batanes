@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Batanes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <p class="tagline">Home of the Ivatans</p>
+    <h1>EXPLORE BATANES</h1>
+    <p class="subtitle">Click a picture to visit a tourist spot.</p>
+
+    <div class="stories">
+        <div class="story" onclick="showPlace(0)">
+            <img src="images/basco-lighthouse.jpg" alt="Basco Lighthouse" />
+            <p>Basco Lighthouse</p>
+        </div>
+        <div class="story" onclick="showPlace(1)">
+            <img src="images/vayang-rolling-hills.jpg" alt="Vayang Rolling Hills" />
+            <p>Vayang Rolling Hills</p>
+        </div>
+        <div class="story" onclick="showPlace(2)">
+            <img src="images/marlboro-country.jpg" alt="Marlboro Country" />
+            <p>Marlboro Country</p>
+        </div>
+        <div class="story" onclick="showPlace(3)">
+            <img src="images/house-of-dakay.jpg" alt="House of Dakay" />
+            <p>House of Dakay</p>
+        </div>
+        <div class="story" onclick="showPlace(4)">
+            <img src="images/honesty-coffee-shop.jpg" alt="Honesty Coffee Shop" />
+            <p>Honesty Coffee Shop</p>
+        </div>
+        <div class="story" onclick="showPlace(5)">
+            <img src="images/chavayan-village.jpg" alt="Chavayan Village" />
+            <p>Chavayan Village</p>
+        </div>
+    </div>
+
+    <div class="map">
+        <span class="tape left"></span>
+        <span class="tape right"></span>
+
+        <div class="gallery" id="gallery">
+            <div class="polaroid" onclick="showPlace(0)">
+                <img src="images/basco-lighthouse.jpg" alt="Basco Lighthouse" />
+                <p>Basco Lighthouse</p>
+            </div>
+            <div class="polaroid" onclick="showPlace(1)">
+                <img src="images/vayang-rolling-hills.jpg" alt="Vayang Rolling Hills" />
+                <p>Vayang Rolling Hills</p>
+            </div>
+            <div class="polaroid" onclick="showPlace(2)">
+                <img src="images/marlboro-country.jpg" alt="Marlboro Country" />
+                <p>Marlboro Country</p>
+            </div>
+            <div class="polaroid" onclick="showPlace(3)">
+                <img src="images/house-of-dakay.jpg" alt="House of Dakay" />
+                <p>House of Dakay</p>
+            </div>
+            <div class="polaroid" onclick="showPlace(4)">
+                <img src="images/honesty-coffee-shop.jpg" alt="Honesty Coffee Shop" />
+                <p>Honesty Coffee Shop</p>
+            </div>
+            <div class="polaroid" onclick="showPlace(5)">
+                <img src="images/chavayan-village.jpg" alt="Chavayan Village" />
+                <p>Chavayan Village</p>
+            </div>
+        </div>
+
+        <img id="bigPhoto" class="big-photo" src="" alt="" />
+
+        <p class="photo-caption" id="caption">Batanes, Philippines</p>
+    </div>
+
+    <div class="info" id="info">
+        <div class="stamp"><span>&#9829;</span>BATANES<br>PH</div>
+        <h2 id="placeName">Welcome to Batanes!</h2>
+        <p id="placeTown">Northernmost province of the Philippines</p>
+        <p id="placeDesc">Choose a tourist spot from the pictures above.</p>
+        <input type="button" value="BACK TO BATANES" onclick="showBatanes()" />
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
